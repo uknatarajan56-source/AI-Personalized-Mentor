@@ -1,0 +1,47 @@
+{
+  "L001": {
+    "name": "Aarav",
+    "interests": [
+      "AI and ML",
+      "Data Science"
+    ],
+    "skill_level": "Intermediate",
+    "completed": [
+      "C001"
+    ],
+    "in_progress": [
+      "C008"
+    ],
+    "weak_areas": [
+      "Mathematics",
+      "Statistics"
+    ],
+    "learning_style": "Visual",
+    "goals": [
+      "Become a Data Scientist"
+    ],
+    "assessment_scores": {},
+    "created_at": "2026-01-01T00:00:00+00:00"
+  },
+  "L002": {
+    "name": "Mira",
+    "interests": [
+      "Python",
+      "Tools"
+    ],
+    "skill_level": "Beginner",
+    "completed": [],
+    "in_progress": [
+      "C001"
+    ],
+    "weak_areas": [
+      "Python"
+    ],
+    "learning_style": "Hands-on",
+    "goals": [
+      "Learn Python programming"
+    ],
+    "assessment_scores": {},
+    "created_at": "2026-01-01T00:00:00+00:00"
+  }
+}

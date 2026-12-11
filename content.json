@@ -1,0 +1,172 @@
+[
+  {
+    "id": "C001",
+    "title": "Python Basics",
+    "topic": "Python",
+    "level": "Beginner",
+    "duration": 120,
+    "type": "Video",
+    "description": "Learn variables, data types, conditions, loops and functions.",
+    "tags": [
+      "python",
+      "programming",
+      "basics"
+    ]
+  },
+  {
+    "id": "C002",
+    "title": "Python Practice Lab",
+    "topic": "Python",
+    "level": "Beginner",
+    "duration": 90,
+    "type": "Exercise",
+    "description": "Practice Python syntax with beginner coding problems.",
+    "tags": [
+      "python",
+      "programming",
+      "practice"
+    ]
+  },
+  {
+    "id": "C003",
+    "title": "Data Structures",
+    "topic": "Computer Science",
+    "level": "Intermediate",
+    "duration": 180,
+    "type": "Course",
+    "description": "Learn arrays, linked lists, stacks, queues, trees and graphs.",
+    "tags": [
+      "data structures",
+      "algorithms",
+      "computer science"
+    ]
+  },
+  {
+    "id": "C004",
+    "title": "Pandas for Data Analysis",
+    "topic": "Data Science",
+    "level": "Intermediate",
+    "duration": 150,
+    "type": "Video",
+    "description": "Clean, transform and analyze data using Pandas DataFrames.",
+    "tags": [
+      "pandas",
+      "data analysis",
+      "python"
+    ]
+  },
+  {
+    "id": "C005",
+    "title": "Statistics for Data Science",
+    "topic": "Mathematics",
+    "level": "Beginner",
+    "duration": 180,
+    "type": "Course",
+    "description": "Understand descriptive statistics, probability and distributions.",
+    "tags": [
+      "statistics",
+      "probability",
+      "math"
+    ]
+  },
+  {
+    "id": "C006",
+    "title": "SQL for Data Science",
+    "topic": "Database",
+    "level": "Beginner",
+    "duration": 120,
+    "type": "Video",
+    "description": "Learn SQL queries, filtering, joins and data extraction.",
+    "tags": [
+      "sql",
+      "database",
+      "data"
+    ]
+  },
+  {
+    "id": "C007",
+    "title": "Data Visualization with Matplotlib",
+    "topic": "Data Science",
+    "level": "Intermediate",
+    "duration": 90,
+    "type": "Video",
+    "description": "Create charts and graphs to communicate data insights.",
+    "tags": [
+      "matplotlib",
+      "visualization",
+      "python"
+    ]
+  },
+  {
+    "id": "C008",
+    "title": "Machine Learning Fundamentals",
+    "topic": "AI and ML",
+    "level": "Intermediate",
+    "duration": 240,
+    "type": "Course",
+    "description": "Explore supervised learning, unsupervised learning and model evaluation.",
+    "tags": [
+      "machine learning",
+      "ml",
+      "algorithms",
+      "ai"
+    ]
+  },
+  {
+    "id": "C009",
+    "title": "Deep Learning Foundations",
+    "topic": "AI and ML",
+    "level": "Advanced",
+    "duration": 300,
+    "type": "Course",
+    "description": "Study neural networks, backpropagation and deep learning concepts.",
+    "tags": [
+      "deep learning",
+      "neural networks",
+      "ai"
+    ]
+  },
+  {
+    "id": "C010",
+    "title": "Natural Language Processing",
+    "topic": "AI and ML",
+    "level": "Advanced",
+    "duration": 240,
+    "type": "Course",
+    "description": "Process text using tokenization, TF-IDF and language models.",
+    "tags": [
+      "nlp",
+      "natural language",
+      "text processing"
+    ]
+  },
+  {
+    "id": "C011",
+    "title": "Git and Version Control",
+    "topic": "Tools",
+    "level": "Beginner",
+    "duration": 60,
+    "type": "Video",
+    "description": "Use Git, commits, branches and remote repositories.",
+    "tags": [
+      "git",
+      "version control",
+      "tools"
+    ]
+  },
+  {
+    "id": "C012",
+    "title": "Build a Data Science Mini Project",
+    "topic": "Data Science",
+    "level": "Advanced",
+    "duration": 360,
+    "type": "Project",
+    "description": "Apply Python, Pandas and machine learning to a complete project.",
+    "tags": [
+      "project",
+      "python",
+      "data science",
+      "machine learning"
+    ]
+  }
+]
